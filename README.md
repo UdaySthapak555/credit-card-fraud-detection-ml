@@ -70,7 +70,7 @@ Decision Tree Selection
 Streamlit Web Application
       ↓
 Fraud Prediction
-
+```
 ## 📊 Model Performance
 
 Three machine learning models were trained and evaluated.
