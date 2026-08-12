@@ -23,7 +23,6 @@ Three machine learning algorithms were trained and evaluated:
 
 After comparing the models, the **Decision Tree** was selected for the Streamlit application based on its strong fraud detection performance.
 
-## 📊 Dataset
 
 ## 📊 Dataset
 
