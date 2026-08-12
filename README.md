@@ -70,3 +70,45 @@ Decision Tree Selection
 Streamlit Web Application
       ↓
 Fraud Prediction
+
+## 📊 Model Performance
+
+Three machine learning models were trained and evaluated.
+
+| Model | Accuracy | Precision | Recall | F1 Score | ROC-AUC |
+|---|---:|---:|---:|---:|---:|
+| Logistic Regression | 92.76% | 2.74% | 51.38% | 5.20% | 78.48% |
+| Decision Tree | **97.67%** | 13.55% | **93.57%** | **23.67%** | **95.43%** |
+| Random Forest | 96.51% | 7.80% | 74.27% | 14.12% | 94.19% |
+
+### 🏆 Selected Model
+
+The **Decision Tree** model was selected for the final application because it achieved:
+
+- Accuracy: **97.67%**
+- Recall: **93.57%**
+- F1 Score: **23.67%**
+- ROC-AUC: **95.43%**
+
+For fraud detection, recall is particularly important because missing a fraudulent transaction can be more problematic than incorrectly flagging a legitimate transaction.
+
+## 📈 Evaluation Results
+
+### Model Comparison
+
+![Model Comparison](screenshots/model_comparison.png)
+
+### Confusion Matrix
+
+![Decision Tree Confusion Matrix](screenshots/confusion_matrix.png)
+
+### ROC Curve
+
+![Decision Tree ROC Curve](screenshots/roc_curve.png)
+
+## 🚀 Run the Application
+
+```bash
+pip install -r requirements.txt
+streamlit run app.py
+
